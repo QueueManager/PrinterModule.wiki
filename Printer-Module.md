@@ -9,7 +9,7 @@
 
 # **Teacher**
 * [Rodrigo Peixoto](https://github.com/rodrigopex)
-* ECOM059 2016.1 - _Micocontrollers and Applications_ class
+* ECOM059 2016.1 - _Microcontrollers and Applications_ class
 
 
 ## **Diagrams**
@@ -20,7 +20,7 @@
 
 ## **Communication**
 
-* The Printer Module(Slave) will communicate with the User Module(Master) by I2C. The passwork will be sent for the Printer Module this way and will be printed. The Printer Module will send information about the printer status back to the User Module by I2c, but this will only be done if the module is working fine.
+* The Printer Module(Slave) will communicate with the User Module(Master) by I2C. The password will be sent for the Printer Module this way and will be printed. The Printer Module will send information about the printer status back to the User Module by I2c, but this will only be done if the module is working fine.
 
 * TTL UART communication will be used to send data from the microcontroller to the thermal printer.
 
