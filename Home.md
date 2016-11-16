@@ -39,7 +39,3 @@
 * Thermal Printer CSN A2
 * Coil 57-58mm
 * Structure for the whole module
-
-## **Conclusion** [So far]
-* I2C communication is not working. It's working fine on the simulation process(by using Proteus software). While using two PICs(16F883), there's no response from the Slave.
-* We've set the Thermal Printer to work with an Arduino first, using TTL UART, and worked fine. The communication between the PIC and the printer worked fine as soon as we set the correctly baud rate(it was only printing trash before).
