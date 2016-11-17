@@ -20,7 +20,7 @@
 
 ## **Communication**
 
-* The Printer Module(Slave) will communicate with the User Module(Master) by I2C. The password will be sent for the Printer Module this way and will be printed. The Printer Module will send information about the printer status back to the User Module by I2c, but this will only be done if the module is working fine.
+* The Printer Module(Slave) will communicate with the User Module(Master) by SPI. The password will be sent for the Printer Module this way and it will be printed.
 
 * TTL UART communication will be used to send data from the microcontroller to the thermal printer.
 
