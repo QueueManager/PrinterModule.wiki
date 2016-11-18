@@ -9,3 +9,6 @@
 * The I2C should be working fine with the parameters set on the simulation but that was never the case. When simulating using the Proteus software, everything seemed to be fine but that wasn't the case.
 * Slave's clock was being set to 0, so there was no possible communication. 
 * We didn't find the problem with I2C. So we changed the serial communication from I2C to SPI.
+
+# **General**
+* Lack of organization, on either software (using duplicated names on codes) and hardware (on protoboard).
